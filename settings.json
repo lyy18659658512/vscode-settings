@@ -1,0 +1,12 @@
+{"editor.rulers": [
+        { "column": 80, "color": "#ff0000" },  // 80 列的竖线为红色
+        { "column": 120, "color": "#00ff00" } // 120 列的竖线为绿色
+],
+"security.workspace.trust.untrustedFiles": "open",
+"git.enableSmartCommit": true,
+"git.autofetch": true,
+"github.copilot.nextEditSuggestions.enabled": true,
+"fittencode.languagePreference.displayPreference": "zh-cn",
+"fittencode.languagePreference.commentPreference": "zh-cn",
+"liveServer.settings.donotShowInfoMsg": true
+}
